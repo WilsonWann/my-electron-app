@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Hello Electron</title>
+</head>
+
+<body>
+  <h1>我的第一個 Electron App</h1>
+
+  <button id="btn">發送訊息給主進程 (IPC)</button>
+  <script>
+    document.getElementById('btn').addEventListener('click', () => {
+      window.api.sendData('來自網頁的問候！')
+    })
+  </script>
+</body>
+
+</html>
